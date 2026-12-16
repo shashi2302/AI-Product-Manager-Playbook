@@ -1,0 +1,49 @@
+# Day 09 — User Journeys and Service Blueprints
+
+## Learning objective
+By the end of this 2-hour session, you should be able to explain and apply **user journeys and service blueprints** in an AI product management context.
+
+## Topics to learn
+Journey stages, touchpoints, moments of truth, backstage operations
+
+## Study plan (2 hours)
+- **0–15 min — Preview:** Read this page and write down what you already know.
+- **15–55 min — Learn:** Study the resources below. Take notes in your own words.
+- **55–80 min — Understand:** Explain the main ideas without looking at your notes. Identify one misconception.
+- **80–110 min — Apply:** Complete the practical task.
+- **110–120 min — Reflect:** Write what changed in your understanding and list one open question.
+
+## Curated resources
+NN/g journey mapping: https://www.nngroup.com/articles/journey-mapping-101/
+
+Use the links as a starting point. Prefer official documentation and primary sources. If a link has moved, search the exact article or topic on the publisher's site.
+
+## Practical assignment
+Map a user's current journey and mark friction, emotion and operational dependencies.
+
+## Required deliverable
+**Current-state journey map**
+
+Save your work in this day's folder. Make your assumptions explicit. Do not present guesses or invented user research as facts; label assumptions and secondary research clearly.
+
+## Interview practice
+**Question:** How does a service blueprint differ from a user journey?
+
+Answer aloud in 2–3 minutes. Use a clear structure:
+1. Define the problem or concept.
+2. Explain your approach.
+3. Describe trade-offs and risks.
+4. State how you would measure success.
+
+## Completion checklist
+- [ ] I studied the core concepts.
+- [ ] I can explain the topic in plain language without reading.
+- [ ] I completed the practical assignment.
+- [ ] I saved the deliverable in GitHub.
+- [ ] I wrote one question I still have.
+
+## Reflection
+- What was the most useful idea today?
+- What did I find confusing?
+- Where could I apply this in a real product?
+- What will I do differently tomorrow?
