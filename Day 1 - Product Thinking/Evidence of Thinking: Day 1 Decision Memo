@@ -1,0 +1,130 @@
+# 04 — Evidence of Thinking: Day 1 Decision Memo
+
+> This is the most important portfolio artefact. It should demonstrate how you reasoned, not merely what you read.
+
+## Project metadata
+
+- Date:
+- Product inspected:
+- Task or journey:
+- Device and context:
+- Time spent:
+- Sources consulted:
+
+## 1. What problem does this concept solve?
+
+Explain in your own words why starting with feature requests can lead to poor product decisions.
+
+Your explanation:
+
+## 2. How does it work?
+
+Describe the process you followed:
+
+1.
+2.
+3.
+4.
+
+Which mental model helped you most?
+
+## 3. Where would an AI PM use it?
+
+Give one concrete AI product scenario.
+
+Explain why problem framing matters before choosing a model, agent, RAG system or chatbot.
+
+Your example:
+
+## 4. What are its limitations?
+
+Consider:
+
+- Users may not articulate their real needs.
+- Observations may be affected by context.
+- Small samples may not represent the market.
+- Metrics may not reflect actual user value.
+- Research questions can introduce bias.
+- A well-framed problem can still be commercially or technically unviable.
+
+Which limitations matter most in your case?
+
+## 5. What did I build or test?
+
+- Artefact created:
+- Experiment designed or run:
+- Tools used:
+- Direct observations:
+- Evidence another person can inspect:
+
+If you did not run a real test, write:
+
+**I designed the experiment; I have not run it yet.**
+
+## 6. What failed?
+
+Record a real difficulty, failed attempt or weak assumption.
+
+- What happened?
+- Why do you think it happened?
+- What evidence supports that explanation?
+- What remains unknown?
+
+If nothing failed, describe the most important uncertainty you discovered.
+
+## 7. What would I improve?
+
+| Improvement | Expected benefit | Effort | Priority reasoning |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+
+## 8. Evidence ledger
+
+| Claim | Type | Evidence or link | Confidence |
+|---|---|---|---|
+| | Observation / source / assumption / unknown | | |
+| | Observation / source / assumption / unknown | | |
+| | Observation / source / assumption / unknown | | |
+
+## 9. Product decision
+
+**Recommendation:** What should the team do next?
+
+**Why now:** Why is this the best next step?
+
+**Do not do yet:** What would be premature?
+
+**Decision-changing evidence:** What result would make you change your recommendation?
+
+## 10. Public portfolio post
+
+Publish evidence, not generic content.
+
+Use this outline:
+
+**Opening:** I investigated [specific user problem], rather than simply [requested feature].
+
+**Context:** The user and situation were...
+
+**My reasoning:** I separated observations from assumptions. The riskiest assumption was...
+
+**What I did:** I created or tested...
+
+**What I learned:** The evidence suggests... It does not yet prove...
+
+**What failed or remains uncertain:** ...
+
+**Next iteration:** I would...
+
+**Interview connection:** I can now explain how I would...
+
+Do not claim to have validated a market based on a few informal conversations.
+
+## 11. Final reflection
+
+- The most important thing I changed my mind about:
+- The assumption I am least confident in:
+- The next question I would investigate:
+- One sentence that captures my product decision:
