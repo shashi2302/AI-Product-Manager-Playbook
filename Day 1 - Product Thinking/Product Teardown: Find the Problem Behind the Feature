@@ -1,0 +1,126 @@
+# 02 — Product Teardown: Find the Problem Behind the Feature
+
+## Objective
+
+Inspect one real product experience and identify a user problem worth investigating.
+
+This is an observation exercise. You are not claiming to know the company's internal metrics or strategy.
+
+## Step 1 — Choose a product and task
+
+Choose one:
+
+- Swiggy/Zomato: Find a restaurant, order food and understand order status.
+- Uber/Ola: Request a ride and understand pickup progress.
+- Google Maps: Choose a route and understand a route change.
+- ChatGPT: Ask a question, evaluate the response and correct it.
+
+Do not review the entire product.
+
+## Step 2 — Define the user
+
+- User segment:
+- User goal:
+- Context:
+- What triggers the task?
+- What does success look like?
+
+## Step 3 — Observe the journey
+
+Complete the task yourself. Record what you actually observe.
+
+| Step | User action | Product response | User uncertainty | Friction |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+
+Capture screenshots or notes if useful. Do not include private information or other people's personal data.
+
+## Step 4 — Separate observations from interpretation
+
+| Direct observation | Interpretation | Confidence | Alternative explanation |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+Example:
+
+"I opened the help section to understand a status label" is an observation if it happened.
+
+"All customers are confused" is an unsupported generalisation.
+
+## Step 5 — Frame the problem
+
+Use:
+
+> [Specific user] needs to [make progress] when [context], because [observed friction or consequence].
+
+- Problem statement:
+- Evidence:
+- Assumptions:
+- Unknowns:
+- Who is affected most?
+- How often might this happen?
+- What happens if it remains unsolved?
+
+If you do not know the frequency, say so.
+
+## Step 6 — Generate three solutions
+
+Do not jump to your first idea.
+
+| Option | Approach | Benefits | Risks |
+|---|---|---|---|
+| A | Improve existing UX | | |
+| B | Process or operational change | | |
+| C | AI-enabled approach, if justified | | |
+
+Ask yourself:
+
+Could a clearer interface, better data, automation or a human support process solve this more reliably than generative AI?
+
+## Step 7 — Define success
+
+- Desired user outcome:
+- Primary metric:
+- Supporting qualitative signal:
+- Guardrail metric:
+- What could make the metric misleading?
+
+Possible metrics:
+
+- Task success rate.
+- Time to complete a task.
+- User understanding of the current state.
+- Repeat use.
+- Support contacts per completed task.
+- Error or escalation rate.
+
+Do not invent a baseline.
+
+## Step 8 — Make your recommendation
+
+Write a short decision:
+
+1. What problem should the team investigate first?
+2. What evidence supports this?
+3. What evidence is missing?
+4. Which solution would you test first?
+5. What result would make you change your mind?
+
+## Final submission
+
+Save your completed teardown in your portfolio.
+
+A strong teardown:
+
+- Describes one user and context.
+- Distinguishes observations from interpretation.
+- Does not generalise from one personal experience.
+- Considers non-AI solutions.
+- Connects the proposal to a user outcome.
+- Clearly states what remains unknown.
