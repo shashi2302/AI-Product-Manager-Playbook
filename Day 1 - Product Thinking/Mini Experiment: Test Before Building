@@ -1,0 +1,109 @@
+# 03 — Mini Experiment: Test Before Building
+
+## Objective
+
+Design a small experiment that reduces uncertainty about your chosen product problem.
+
+You do not need to code or build a complete product.
+
+## 1. Select an assumption
+
+Return to your product teardown.
+
+- Assumption:
+- Why does it matter?
+- Impact if wrong (1–5):
+- Uncertainty (1–5):
+- Risk priority (impact × uncertainty):
+
+## 2. Write a hypothesis
+
+Use this structure:
+
+> We believe [user segment] experiences [problem] in [context]. If we [small intervention], then [observable outcome] will change because [reason].
+
+Your hypothesis:
+
+## 3. Choose an experiment
+
+| Method | Useful when | Limitation |
+|---|---|---|
+| User interviews | Understanding needs and workarounds | Small samples do not prove prevalence |
+| Usability testing | Observing task friction | Participants may not represent all users |
+| Figma prototype | Testing a proposed flow | Stated preference is not actual behaviour |
+| Support-ticket review | Finding recurring issues | Only represents people who contacted support |
+| Concierge test | Manually delivering a proposed service | May not reflect scalable costs |
+
+Selected method:
+
+- Participants or data source:
+- Recruitment approach:
+- Questions or tasks:
+- What will you record?
+- How will you protect privacy?
+
+## 4. Define success before testing
+
+Example:
+
+"In five moderated sessions, at least four participants complete the task without a hint."
+
+This is a directional learning threshold, not statistical proof.
+
+- Primary signal:
+- Success threshold:
+- Failure threshold:
+- What would be inconclusive?
+- What will you do for each result?
+
+## 5. Record results honestly
+
+If you can conduct an ethical test, record what actually happened.
+
+If you cannot, label the work **Experiment designed — not yet run**.
+
+Never invent participants, quotes or results.
+
+| Session | What happened | Quote (with permission only) | Learning |
+|---|---|---|---|
+| P1 | | | |
+| P2 | | | |
+| P3 | | | |
+
+## 6. Interpret the results
+
+- What did the test support?
+- What did it not establish?
+- What surprised you?
+- What alternative explanation exists?
+- What bias might be present?
+- What is the next smallest test?
+
+## 7. AI product extension
+
+If your concept uses AI, define:
+
+- Example inputs and scenarios:
+- Expected acceptable behaviour:
+- Unacceptable behaviour:
+- How will you identify hallucinations?
+- When should the system say it does not know?
+- When should it escalate to a human?
+- How will you protect sensitive data?
+- What are the cost and latency constraints?
+
+A demo that works once does not prove reliable AI product quality.
+
+Test common cases, edge cases and adversarial inputs.
+
+## Experiment brief — final submission
+
+Your one-page brief must contain:
+
+1. Assumption.
+2. Hypothesis.
+3. Method.
+4. Participants or data source.
+5. Success threshold.
+6. Results or "not yet run".
+7. Decision and next step.
