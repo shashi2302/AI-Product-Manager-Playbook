@@ -1,0 +1,102 @@
+# 05 — Interview Practice: Product Thinking
+
+## Core interview question
+
+**A stakeholder asks you to add an AI chatbot to the product. How would you approach the request?**
+
+Do not jump directly to a model or feature.
+
+## Answer framework
+
+### 1. Clarify the context
+
+- Which users are affected?
+- What are they trying to accomplish?
+- Where does the problem occur?
+- What user or business outcome matters?
+
+### 2. Understand the current experience
+
+- Observe the journey.
+- Review available support tickets and analytics.
+- Speak to users and frontline teams.
+- Identify existing workarounds.
+
+### 3. Frame the problem
+
+State the user, context, unmet need and consequence.
+
+Separate facts from assumptions.
+
+### 4. Explore alternatives
+
+Compare:
+
+- Better UX or information architecture.
+- Search or workflow automation.
+- Human support or operational changes.
+- AI, if flexible language understanding creates a real advantage.
+
+### 5. Test the riskiest assumption
+
+Design a small experiment.
+
+Define the success threshold and guardrails before testing.
+
+### 6. Evaluate AI-specific quality
+
+If AI is justified, evaluate:
+
+- Task success and correctness.
+- Grounding and unsupported claims.
+- Common and edge-case performance.
+- Latency and cost.
+- Privacy and security.
+- User correction and human escalation.
+
+### 7. Decide and iterate
+
+Explain what evidence supports launch, what would block it and what you would monitor.
+
+## Example answer
+
+"I would first clarify what problem the stakeholder expects the chatbot to solve and for which users. I would inspect the current journey and review available support data, analytics and user research to understand where people get stuck.
+
+I would distinguish observed friction from assumptions, then define a measurable outcome such as successful task completion or fewer avoidable support contacts, with a trust or error-rate guardrail.
+
+I would not assume a chatbot is the right answer. I would compare simpler options such as clearer information, better search or workflow automation.
+
+If the problem requires flexible language understanding and AI appears justified, I would prototype a narrow use case, test representative and edge-case questions, and define when the system must say it does not know or escalate to a person.
+
+I would recommend proceeding only if the test shows meaningful user benefit without unacceptable quality, privacy, cost or latency trade-offs."
+
+## Follow-up questions
+
+1. How would you know whether the problem is worth solving?
+2. What if users request a feature but analytics show low usage?
+3. How would you prioritise user pain against business value?
+4. What if your experiment produces mixed results?
+5. What if your AI prototype is impressive but frequently wrong?
+6. How would you define success before launch?
+7. What if model costs doubled?
+8. How would you communicate uncertainty to an executive?
+
+## Practice exercise
+
+Record a 60–90 second answer using your phone or Loom.
+
+Assess yourself:
+
+- Did I clarify the user and problem?
+- Did I avoid assuming AI was necessary?
+- Did I mention evidence and uncertainty?
+- Did I define an outcome and guardrail?
+- Did I describe a test and decision rule?
+- Did I explain AI-specific risks?
+
+
+## Further resources
+
+- Google PAIR Guidebook: https://pair.withgoogle.com/guidebook/
+- NIST AI Risk Management Framework: https://www.nist.gov/itl/ai-risk-management-framework
+- Atlassian Product Management: https://www.atlassian.com/agile/product-management
