@@ -1,0 +1,149 @@
+# 05 — Research Synthesis: Turn Conversations into Insights
+
+## Objective
+
+Convert raw research observations into patterns, insights and unanswered questions.
+
+Research synthesis is not simply summarising interviews. It requires comparing evidence, identifying similarities and contradictions, and avoiding unsupported generalisations.
+
+## 1. Research inventory
+
+| Session ID | User segment | Research method | Main topic |
+|---|---|---|---|
+| P1 | | | |
+| P2 | | | |
+| P3 | | | |
+| P4 | | | |
+| P5 | | | |
+
+If you have not conducted interviews, mark the table as a research-planning template.
+
+## 2. Organise observations
+
+Group related observations into themes.
+
+Possible themes:
+- Time and effort.
+- Information availability.
+- Trust and confidence.
+- Repeated manual work.
+- Errors and recovery.
+- Communication.
+- Cost and operational risk.
+
+| Observation | Participant IDs | Theme | Evidence |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+Do not force observations into a theme simply because it supports your original idea.
+
+## 3. Identify patterns
+
+Ask:
+
+- Did multiple participants describe similar situations?
+- Did they use similar workarounds?
+- Were consequences similar?
+- Were there important differences between user segments?
+- Did anyone disagree with the emerging pattern?
+
+Pattern:
+
+Supporting evidence:
+
+Contradictory evidence:
+
+Remaining uncertainty:
+
+## 4. Convert observations into insights
+
+Use this structure:
+
+> We observed [behaviour] among [specific participants] in [context]. This may indicate [underlying need], because [reason supported by evidence].
+
+Example — illustrative only:
+
+"We observed that several participants checked more than one source to understand delivery progress. This may indicate a need for more consistent status information."
+
+Do not use this example as a real research finding.
+
+## 5. Build an insight table
+
+| Insight | Supporting evidence | Confidence | Next question |
+|---|---|---|---|
+| | | Low / Medium / High | |
+| | | Low / Medium / High | |
+| | | Low / Medium / High | |
+
+Confidence should reflect the quality, consistency and relevance of evidence, not how strongly you believe the idea.
+
+## 6. Identify unmet needs
+
+For each insight, ask:
+
+- What is the user trying to achieve?
+- What prevents progress?
+- What workaround exists?
+- What remains unsolved?
+- What happens if the issue continues?
+
+Potential unmet need:
+
+## 7. Segment differences
+
+Different users can experience the same product differently.
+
+| User segment | Main need | Main difficulty | Existing workaround |
+|---|---|---|---|
+| New users | | | |
+| Experienced users | | | |
+| High-frequency users | | | |
+
+Only complete segments supported by your research. Do not assume every segment behaves differently.
+
+## 8. Prioritise opportunities
+
+Use a qualitative assessment:
+
+| Opportunity | User impact | Evidence strength | Business relevance | Open questions |
+|---|---|---|---|---|
+| A | | | | |
+| B | | | | |
+| C | | | | |
+
+Avoid false precision. If you assign numeric scores, explain the scoring criteria.
+
+## 9. What did the research not establish?
+
+This section is mandatory.
+
+- What cannot be generalised?
+- What assumptions remain untested?
+- Which user groups were missing?
+- What data would strengthen the conclusion?
+- What would disprove the emerging insight?
+
+## 10. Final synthesis
+
+**Most important observed pattern:**
+
+**Most promising user need:**
+
+**Strongest supporting evidence:**
+
+**Biggest contradiction:**
+
+**Most important unknown:**
+
+**Recommended next research step:**
+
+## Quality standard
+
+Good synthesis preserves the difference between:
+
+- What participants said.
+- What participants did.
+- What the researcher inferred.
+- What the team still needs to test.
