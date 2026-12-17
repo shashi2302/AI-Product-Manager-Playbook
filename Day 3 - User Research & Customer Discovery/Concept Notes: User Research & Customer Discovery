@@ -1,0 +1,213 @@
+# 01 — Concept Notes: User Research & Customer Discovery
+
+## 1. What is customer discovery?
+
+Customer discovery is the process of understanding potential users, their problems, behaviours, needs, constraints and existing alternatives.
+
+It helps product teams answer:
+
+- Who experiences the problem?
+- In what circumstances?
+- How do they currently solve it?
+- What makes their current solution inadequate?
+- How important is the problem?
+- Would a better solution create meaningful value?
+
+The objective is not to convince people to use your idea. It is to learn whether your assumptions are correct.
+
+## 2. The difference between customer discovery and solution validation
+
+| Customer discovery | Solution validation |
+|---|---|
+| Understands the problem | Tests a proposed solution |
+| Investigates existing behaviour | Investigates reactions and behaviour around a prototype |
+| Finds unmet needs | Tests whether a solution addresses those needs |
+| Happens before committing to a solution | Happens after a solution direction exists |
+
+Example:
+
+Discovery question: "Tell me about the last time you had difficulty understanding your delivery status."
+
+Validation question: "Can you use this prototype to understand your delivery status?"
+
+These are different research activities.
+
+## 3. Qualitative vs quantitative research
+
+### Qualitative research
+
+Helps explain why and how something happens.
+
+Methods:
+- User interviews.
+- Contextual observation.
+- Usability testing.
+- Diary studies.
+- Open-ended feedback.
+
+Example: Understanding why warehouse operators maintain separate spreadsheets despite having an inventory system.
+
+### Quantitative research
+
+Helps measure how often, how many or how much.
+
+Methods:
+- Surveys with structured questions.
+- Product analytics.
+- Conversion funnels.
+- Support-ticket categorisation.
+- Experiment results.
+
+Example: Measuring the percentage of warehouse inventory adjustments that require manual reconciliation.
+
+### Use them together
+
+Qualitative research helps discover explanations. Quantitative research helps estimate patterns and scale.
+
+A survey alone may tell you that users report a problem. An interview can reveal the circumstances and workaround behind it.
+
+## 4. The anatomy of a good user interview
+
+A useful interview has five stages:
+
+1. Introduction and consent.
+2. Context and background.
+3. Recent real behaviour.
+4. Problems, workarounds and consequences.
+5. Closing questions and permission for follow-up.
+
+Ask about actual experiences rather than hypothetical preferences.
+
+Weak:
+
+"Would you use an AI assistant that automatically solves this problem?"
+
+Better:
+
+"Tell me about the last time you encountered this problem. What did you do next?"
+
+## 5. Avoid leading questions
+
+Leading questions push participants toward an answer.
+
+| Leading question | Better question |
+|---|---|
+| Would an AI chatbot help you? | How do you currently find answers? |
+| Don't you find this confusing? | What, if anything, was unclear? |
+| Would you pay for this? | What do you currently spend to solve this problem? |
+| Do you like this feature? | What would you do differently after seeing it? |
+| Is this your biggest problem? | What are the most difficult parts of this task? |
+
+## 6. Five powerful interview techniques
+
+### A. Ask for a recent example
+
+"Walk me through the last time this happened."
+
+Recent examples are generally more useful than abstract opinions.
+
+### B. Ask about workarounds
+
+"What did you do when the normal process did not work?"
+
+Workarounds can reveal unmet needs.
+
+### C. Explore consequences
+
+"What happened because of that?"
+
+Look for lost time, money, trust, effort or opportunity.
+
+### D. Ask why, carefully
+
+Follow up to understand the underlying reason. Do not interrogate or repeatedly ask "why" in a way that makes participants defensive.
+
+### E. Observe behaviour
+
+What people do can differ from what they say they do.
+
+Where possible, observe the task rather than relying exclusively on memory.
+
+## 7. The Jobs To Be Done connection
+
+Users do not simply buy features. They use products to make progress in a situation.
+
+A simplified JTBD statement:
+
+> When [situation], I want to [motivation], so I can [desired progress].
+
+Example:
+
+"When I am waiting for a delivery, I want to understand whether it is progressing normally, so I can plan my next activity."
+
+This describes the job rather than prescribing a feature.
+
+## 8. Common research biases
+
+- **Confirmation bias:** Looking for evidence that supports your idea.
+- **Leading-question bias:** Influencing answers through wording.
+- **Selection bias:** Speaking only to people who are easy to reach.
+- **Recall bias:** Participants misremembering past events.
+- **Social desirability bias:** Participants giving answers they think you want.
+- **Survivorship bias:** Studying only people who successfully completed a journey.
+
+Mitigation:
+- Ask about recent behaviour.
+- Recruit varied participants.
+- Use neutral language.
+- Record contradictory evidence.
+- Separate raw observations from interpretations.
+
+## 9. How an AI PM uses customer discovery
+
+Imagine a company proposes an AI assistant for warehouse managers.
+
+Before building, investigate:
+
+- How do managers currently identify stock discrepancies?
+- Which systems do they use?
+- What causes delays?
+- How often do discrepancies occur?
+- What is the cost of an incorrect stock decision?
+- Which tasks require human judgement?
+- What information is unavailable or unreliable?
+
+Only then consider whether an AI assistant, conventional automation, better reporting or a process change is appropriate.
+
+## 10. Research findings are not automatically product requirements
+
+A participant saying "I want a dashboard" does not prove that a dashboard is the best solution.
+
+Interpret the request:
+
+- What task were they trying to complete?
+- What prevented them from completing it?
+- What outcome did they want?
+- What alternatives have they tried?
+- How often does this occur?
+
+Translate the need into an opportunity, then test possible solutions.
+
+## 11. Knowledge check
+
+Answer in your own words:
+
+1. What is customer discovery?
+2. How does it differ from solution validation?
+3. When would you use qualitative research?
+4. Why is asking about the last real experience useful?
+5. What is confirmation bias?
+6. Why should an AI PM investigate non-AI solutions?
+7. What is the difference between a customer quote and a product insight?
+
+## Learning resources
+
+- [Y Combinator — How to Talk to Users](https://www.ycombinator.com/library/6g-how-to-talk-to-users)
+- [Strategyzer — Testing Business Ideas](https://www.strategyzer.com/library/testing-business-ideas)
+- [Nielsen Norman Group — User Interviews](https://www.nngroup.com/articles/user-interviews/)
+- [Google PAIR Guidebook](https://pair.withgoogle.com/guidebook/)
+- [IDEO Design Thinking](https://designthinking.ideo.com/)
+
+## Assignment
+
+Explain the difference between customer discovery and solution validation using an example from your Day 1 product.
