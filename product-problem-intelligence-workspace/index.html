@@ -1,2 +1,113 @@
 
 
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Product Problem Intelligence Workspace</title>
+<meta name="claude:search" content="A product teardown workspace for product managers. Analyse a product, log user problems, map features to outcomes, track evidence versus assumptions, and get an auto-ranked product opportunity report. Pre-filled with a Notion example. Similar to a lightweight opportunity solution tree or discovery tracker.">
+<style>
+:root{--bg:#f7f6f3;--surf:#fff;--tx:#1d1d1b;--mu:#6b6a65;--bd:#e3e1db;--ac:#2f5fd0;--ok:#1f8a4c;--wn:#b7791f;--er:#c0392b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171716;--surf:#222221;--tx:#ecebe6;--mu:#9a988f;--bd:#363633;--ac:#7ea2ff;--ok:#4cc27f;--wn:#e0b04f;--er:#ec7a6c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171716;--surf:#222221;--tx:#ecebe6;--mu:#9a988f;--bd:#363633;--ac:#7ea2ff;--ok:#4cc27f;--wn:#e0b04f;--er:#ec7a6c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:22px 20px 0;max-width:1000px;margin:auto}h1{font-size:22px;margin:0 0 2px}header p{margin:0;color:var(--mu)}
+nav{display:flex;gap:4px;overflow-x:auto;max-width:1000px;margin:14px auto 0;padding:0 20px;border-bottom:1px solid var(--bd)}
+nav button{background:none;border:0;color:var(--mu);padding:10px 12px;cursor:pointer;font:inherit;white-space:nowrap;border-bottom:2px solid transparent}
+nav button.on{color:var(--tx);border-color:var(--ac);font-weight:600}
+main{max-width:1000px;margin:auto;padding:18px 20px 60px}
+.card{background:var(--surf);border:1px solid var(--bd);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+h2{font-size:17px;margin:4px 0 10px}h3{font-size:15px;margin:0 0 6px}
+.mu{color:var(--mu);font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--bd);vertical-align:top;font-size:14px}th{color:var(--mu);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+input,select,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:6px;padding:6px 8px;max-width:100%}
+input[type=number]{width:56px}textarea{width:100%}
+button.b{background:var(--ac);color:#fff;border:0;border-radius:6px;padding:7px 12px;cursor:pointer;font:inherit}button.x{background:none;border:0;color:var(--mu);cursor:pointer;font-size:16px}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;border:1px solid var(--bd)}
+.Verified,.Strong{color:var(--ok);border-color:var(--ok)}.Observed,.Partial{color:var(--ac);border-color:var(--ac)}.Assumption,.Gap{color:var(--wn);border-color:var(--wn)}.Refuted{color:var(--er);border-color:var(--er)}
+.bar{height:8px;background:var(--bd);border-radius:4px;overflow:hidden;min-width:70px}.bar i{display:block;height:100%;background:var(--ac)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}.big{font-size:26px;font-weight:700}
+.note{border-left:3px solid var(--wn);padding:6px 12px;background:var(--surf);margin-bottom:12px;font-size:13px;color:var(--mu)}
+@media print{nav,.noprint{display:none!important}body{background:#fff;color:#000}}
+</style></head><body>
+<header><h1>Product Problem Intelligence Workspace</h1><p>Teardown → problems → feature-outcome map → evidence tracker → opportunity report</p></header>
+<nav id="nav"></nav><main id="main"></main>
+<script>
+const KEY="ppiw-v1";
+const seed={
+product:{name:"Notion",category:"All-in-one workspace (docs, databases, wikis, projects)",users:"Students, startup teams, freelancers, ops and PM teams",model:"Freemium, per-seat team plans, AI add-on",jtbd:"Help me organise knowledge and work in one place that fits how I think.",bet:"Flexible building blocks beat rigid single-purpose tools."},
+problems:[
+{id:"P1",t:"Blank-page setup overhead: new users must design their own system before getting value",who:"New solo users, students",s:4,f:5,w:"Copy templates from the gallery or YouTube"},
+{id:"P2",t:"Databases, relations and formulas have a steep learning curve",who:"Team leads, ops, PMs",s:4,f:4,w:"Ask the one ‘Notion person’ on the team"},
+{id:"P3",t:"Findability decays as workspaces grow: duplicate, stale and orphaned pages",who:"Teams of 10+",s:4,f:4,w:"Ask colleagues in chat for the link"},
+{id:"P4",t:"Slow load and sync on large pages and databases, especially on mobile",who:"Heavy users, mobile users",s:4,f:3,w:"Split pages, archive old data"},
+{id:"P5",t:"Offline access and reliability worries for critical notes",who:"Travellers, students on patchy networks",s:3,f:3,w:"Keep a parallel notes app"},
+{id:"P6",t:"Permissions and sharing are hard to reason about",who:"Admins, client-facing teams",s:3,f:3,w:"Manual audits, separate workspaces"}],
+features:[
+{n:"Blocks and pages",o:"Capture any content type in one place",p:["P1"],fit:"Strong"},
+{n:"Template gallery",o:"Start fast without designing a system",p:["P1"],fit:"Partial"},
+{n:"Databases and views",o:"See the same data as table, board, calendar",p:["P2"],fit:"Partial"},
+{n:"Search",o:"Retrieve the right page quickly",p:["P3"],fit:"Partial"},
+{n:"Notion AI",o:"Draft, summarise, and answer from workspace content",p:["P3","P1"],fit:"Partial"},
+{n:"Page and workspace sharing",o:"Collaborate safely with the right people",p:["P6"],fit:"Partial"},
+{n:"Mobile and offline",o:"Work anywhere without friction",p:["P4","P5"],fit:"Gap"},
+{n:"Workspace health and cleanup",o:"Keep knowledge current as teams scale",p:["P3"],fit:"Gap"}],
+claims:[
+{c:"A template gallery exists and is the main answer to blank-page setup",p:"P1",st:"Observed",src:"Product walkthrough",test:"Measure template-use rate in first week (needs analytics)"},
+{c:"Databases support multiple views of one dataset",p:"P2",st:"Observed",src:"Product walkthrough",test:"-"},
+{c:"Most new users abandon before building a working system",p:"P1",st:"Assumption",src:"Hypothesis",test:"Run 5 first-session usability tests; check public churn commentary"},
+{c:"Relations and formulas are where non-technical users stall",p:"P2",st:"Assumption",src:"Forum anecdotes, unverified",test:"Interview 6 team leads; tag where they gave up"},
+{c:"Teams above ~10 people accumulate stale or duplicate pages",p:"P3",st:"Assumption",src:"Hypothesis",test:"Audit 3 real team workspaces for page age and duplicates"},
+{c:"Large databases load noticeably slower on mobile",p:"P4",st:"Assumption",src:"App store review themes, unverified",test:"Sample 100 recent app reviews; benchmark one large database"},
+{c:"Users keep a second notes app for offline reliability",p:"P5",st:"Assumption",src:"Hypothesis",test:"Survey 30 users on backup tools"},
+{c:"Admins struggle to audit who can see what",p:"P6",st:"Assumption",src:"Hypothesis",test:"Interview 4 workspace admins"}]};
+let D;try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!D||!D.product)D=JSON.parse(JSON.stringify(seed));
+let tab="overview";
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const W={Verified:1,Observed:.7,Assumption:0,Refuted:0};
+function cover(pid){const cs=D.claims.filter(c=>c.p===pid&&c.st!=="Refuted");if(!cs.length)return 0;return cs.reduce((a,c)=>a+W[c.st],0)/cs.length}
+function scored(){return D.problems.map(p=>{const raw=p.s*p.f,cv=cover(p.id),gaps=D.features.filter(f=>f.p.includes(p.id)&&f.fit==="Gap").length,part=D.features.filter(f=>f.p.includes(p.id)&&f.fit==="Partial").length;
+const adj=raw*(0.4+0.6*cv)*(1+0.15*gaps+0.05*part);return{...p,raw,cv,gaps,adj}}).sort((a,b)=>b.adj-a.adj)}
+const tabs=[["overview","1 Teardown"],["problems","2 User problems"],["map","3 Feature → outcome"],["tracker","4 Evidence tracker"],["report","5 Opportunity report"]];
+function nav(){document.getElementById("nav").innerHTML=tabs.map(([k,l])=>`<button class="${k===tab?"on":""}" onclick="go('${k}')">${l}</button>`).join("")}
+function go(k){tab=k;render()}
+function set(path,v){const[a,i,k]=path.split(".");if(i===undefined)D[a]=v;else if(k===undefined)D[a][i]=v;else D[a][i][k]=v;save();}
+function setN(a,i,k,v){D[a][i][k]=Math.max(1,Math.min(5,+v||1));save();}
+function pname(id){const p=D.problems.find(x=>x.id===id);return p?id+" · "+p.t.split(":")[0]:id}
+function render(){nav();const m=document.getElementById("main");
+if(tab==="overview"){const P=D.product,f=[["name","Product"],["category","Category"],["users","Who uses it"],["model","Business model"],["jtbd","Core job to be done"],["bet","Core product bet"]];
+const ev=D.claims.filter(c=>c.st==="Verified"||c.st==="Observed").length;
+m.innerHTML=`<div class="note">Example data for ${esc(P.name)} is a starting hypothesis set from general product knowledge, not fresh research. Replace claims with your own evidence as you go. Everything is editable and saved in this browser.</div>
+<div class="card"><h2>Product teardown</h2>${f.map(([k,l])=>`<p class="mu" style="margin:8px 0 2px">${l}</p><input style="width:100%" value="${esc(P[k])}" onchange="D.product.${k}=this.value;save()">`).join("")}</div>
+<div class="grid"><div class="card"><div class="big">${D.problems.length}</div><div class="mu">user problems logged</div></div><div class="card"><div class="big">${D.features.length}</div><div class="mu">features mapped</div></div><div class="card"><div class="big">${ev}/${D.claims.length}</div><div class="mu">claims backed by evidence</div></div></div>
+<div class="row noprint"><button class="b" onclick="if(confirm_reset())reset()">Reset to example</button></div>`}
+if(tab==="problems"){m.innerHTML=`<div class="card scroll"><h2>User problems</h2><p class="mu">Score severity (pain when it happens) and frequency (how often, across users) from 1–5.</p><table><tr><th>ID</th><th>Problem</th><th>Who</th><th>Sev</th><th>Freq</th><th>Current workaround</th><th></th></tr>
+${D.problems.map((p,i)=>`<tr><td>${p.id}</td><td><textarea rows="2" onchange="set('problems.${i}.t',this.value)">${esc(p.t)}</textarea></td><td><input value="${esc(p.who)}" onchange="set('problems.${i}.who',this.value)"></td><td><input type="number" min="1" max="5" value="${p.s}" onchange="setN('problems',${i},'s',this.value)"></td><td><input type="number" min="1" max="5" value="${p.f}" onchange="setN('problems',${i},'f',this.value)"></td><td><input value="${esc(p.w)}" onchange="set('problems.${i}.w',this.value)"></td><td><button class="x" title="Delete" onclick="del('problems',${i})">×</button></td></tr>`).join("")}</table>
+<div class="row noprint"><input id="np" placeholder="New problem…" style="flex:1;min-width:200px"><button class="b" onclick="addP()">Add problem</button></div></div>`}
+if(tab==="map"){const opts=D.problems.map(p=>p.id);m.innerHTML=`<div class="card scroll"><h2>Feature → outcome map</h2><p class="mu">Fit shows how well each feature serves the problems it targets. “Gap” rows are where the product promise is weakest.</p><table><tr><th>Feature</th><th>User outcome</th><th>Problems addressed</th><th>Fit</th><th></th></tr>
+${D.features.map((f,i)=>`<tr><td><input value="${esc(f.n)}" onchange="set('features.${i}.n',this.value)"></td><td><input value="${esc(f.o)}" onchange="set('features.${i}.o',this.value)" style="width:100%"></td><td><input value="${esc(f.p.join(", "))}" onchange="D.features[${i}].p=this.value.split(/[ ,]+/).filter(Boolean);save()" style="width:90px" title="e.g. P1, P3"></td><td><select onchange="set('features.${i}.fit',this.value);render()">${["Strong","Partial","Gap"].map(o=>`<option ${o===f.fit?"selected":""}>${o}</option>`).join("")}</select></td><td><button class="x" onclick="del('features',${i})">×</button></td></tr>`).join("")}</table>
+<div class="row noprint"><input id="nf" placeholder="New feature…" style="flex:1;min-width:200px"><button class="b" onclick="addF()">Add feature</button></div></div>
+<div class="card"><h3>Problems with no strong feature</h3>${D.problems.filter(p=>!D.features.some(f=>f.p.includes(p.id)&&f.fit==="Strong")).map(p=>`<div>${esc(pname(p.id))}</div>`).join("")||"<span class='mu'>None</span>"}</div>`}
+if(tab==="tracker"){const cnt=s=>D.claims.filter(c=>c.st===s).length;
+m.innerHTML=`<div class="card"><h2>Evidence vs assumption tracker</h2><div class="row">${["Verified","Observed","Assumption","Refuted"].map(s=>`<span class="tag ${s}">${s}: ${cnt(s)}</span>`).join("")}</div><p class="mu">Verified = confirmed by data or direct user research. Observed = seen in the product itself. Assumption = a belief still to test. Turn assumptions into evidence using the “next test” column.</p></div>
+<div class="card scroll"><table><tr><th>Claim</th><th>Problem</th><th>Status</th><th>Source</th><th>Next test</th><th></th></tr>
+${D.claims.map((c,i)=>`<tr><td><textarea rows="3" onchange="set('claims.${i}.c',this.value)">${esc(c.c)}</textarea></td><td><select onchange="set('claims.${i}.p',this.value)">${D.problems.map(p=>`<option ${p.id===c.p?"selected":""}>${p.id}</option>`).join("")}</select></td><td><select onchange="set('claims.${i}.st',this.value);render()">${["Verified","Observed","Assumption","Refuted"].map(o=>`<option ${o===c.st?"selected":""}>${o}</option>`).join("")}</select></td><td><textarea rows="3" onchange="set('claims.${i}.src',this.value)">${esc(c.src)}</textarea></td><td><textarea rows="3" onchange="set('claims.${i}.test',this.value)">${esc(c.test)}</textarea></td><td><button class="x" onclick="del('claims',${i})">×</button></td></tr>`).join("")}</table>
+<div class="row noprint"><input id="nc" placeholder="New claim…" style="flex:1;min-width:200px"><select id="ncp">${D.problems.map(p=>`<option>${p.id}</option>`).join("")}</select><button class="b" onclick="addC()">Add claim</button></div></div>`}
+if(tab==="report"){const S=scored(),P=D.product,top=S.slice(0,3),risky=S.filter(p=>p.cv<.4&&p.raw>=12);
+const asm=D.claims.filter(c=>c.st==="Assumption");
+m.innerHTML=`<div class="note noprint">Use the artifact’s Export → PDF to save this report. Scores update live from the other tabs.</div>
+<div class="card"><h2>Product opportunity report: ${esc(P.name)}</h2><p>${esc(P.name)} is a ${esc(P.category.toLowerCase())} for ${esc(P.users.toLowerCase())}. Its bet: ${esc(P.bet.toLowerCase())} This report ranks user problems by pain, frequency, evidence strength and how weakly current features address them.</p></div>
+<div class="card"><h3>Top opportunities</h3>${top.map((p,i)=>`<p><b>${i+1}. ${esc(p.t)}</b><br><span class="mu">${esc(p.who)} · severity ${p.s}, frequency ${p.f} · evidence coverage ${Math.round(p.cv*100)}% · ${p.gaps} feature gap${p.gaps===1?"":"s"}</span></p>`).join("")}</div>
+<div class="card scroll"><h3>Full ranking</h3><table><tr><th>#</th><th>Problem</th><th>Pain × freq</th><th>Evidence</th><th>Priority score</th></tr>
+${S.map((p,i)=>{const mx=S[0].adj||1;return`<tr><td>${i+1}</td><td>${esc(p.id)} · ${esc(p.t)}</td><td>${p.raw}</td><td>${Math.round(p.cv*100)}%</td><td><div class="bar"><i style="width:${Math.round(p.adj/mx*100)}%"></i></div>${p.adj.toFixed(1)}</td></tr>`}).join("")}</table><p class="mu">Priority = severity × frequency × (0.4 + 0.6 × evidence coverage) × a boost for gap and partial-fit features. Verified counts 1.0, Observed 0.7, Assumption 0.</p></div>
+<div class="card"><h3>Opportunity directions</h3>${top.map(p=>`<p><b>${esc(p.id)}:</b> ${p.gaps?"Existing features leave a clear gap. Prototype a dedicated solution and test it with the people who use the workaround (“"+esc(p.w)+"”).":"Features exist but fit is partial. Improve guidance and defaults before building anything new; the workaround today is “"+esc(p.w)+"”."}</p>`).join("")}</div>
+<div class="card"><h3>Evidence risk</h3>${risky.length?`<p>High-pain problems resting mostly on assumptions: ${risky.map(p=>esc(p.id)).join(", ")}. Validate these before committing roadmap time.</p>`:"<p>No high-pain problem is resting mostly on assumptions.</p>"}<p class="mu">${asm.length} open assumptions. Most urgent tests:</p><ul>${asm.filter(c=>top.some(t=>t.id===c.p)).map(c=>`<li>${esc(c.c)} <span class="mu">→ ${esc(c.test)}</span></li>`).join("")||"<li class='mu'>None for the top problems.</li>"}</ul></div>`}}
+function del(a,i){D[a].splice(i,1);save();render()}
+function addP(){const v=document.getElementById("np").value.trim();if(!v)return;const n=Math.max(0,...D.problems.map(p=>+p.id.slice(1)))+1;D.problems.push({id:"P"+n,t:v,who:"",s:3,f:3,w:""});save();render()}
+function addF(){const v=document.getElementById("nf").value.trim();if(!v)return;D.features.push({n:v,o:"",p:[],fit:"Partial"});save();render()}
+function addC(){const v=document.getElementById("nc").value.trim();if(!v)return;D.claims.push({c:v,p:document.getElementById("ncp").value,st:"Assumption",src:"",test:""});save();render()}
+let armed=false;function confirm_reset(){if(armed){armed=false;return true}armed=true;event.target.textContent="Click again to erase your edits";setTimeout(()=>{armed=false},4000);return false}
+function reset(){D=JSON.parse(JSON.stringify(seed));save();render()}
+render();
+</script></body></html>
