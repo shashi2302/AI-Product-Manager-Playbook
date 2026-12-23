@@ -1,0 +1,274 @@
+# Day 02 — Product Thinking: Features vs Problems, Outputs vs Outcomes
+
+
+**Case study: Food-delivery order tracking — Swiggy and Zomato  
+  
+Desk-research teardown and product hypotheses; not an internal analysis of either company.
+
+
+
+## 1. Executive summary
+
+Order tracking is often described as a map, a delivery-partner marker, or a sequence of status updates. Those are interface elements and product outputs.
+
+The underlying customer problem is broader:
+
+> After placing an order, customers have limited certainty about whether it is progressing as expected, when it will arrive, and what they should do when something goes wrong.
+
+A useful product teardown therefore starts with the uncertainty and decisions the customer faces—not with a list of screens.
+
+**Product thesis:** Improve customers' confidence and ability to act during the post-checkout waiting period by providing timely, understandable, trustworthy order progress and clear recovery paths when the delivery deviates from expectations.
+
+This is a hypothesis to validate with users and product data, not a claim about Swiggy's or Zomato's internal strategy or performance.
+
+## 2. Product-thinking concepts
+
+### Feature vs problem
+
+| Feature-first framing | Problem-first framing |
+|---|---|
+| Add a live map. | Customers cannot tell whether the order is progressing normally. |
+| Show an ETA. | Customers need a credible expectation of when to be ready. |
+| Send more notifications. | Customers need important changes communicated without notification fatigue. |
+| Add a help button. | Customers need a clear recovery path when the order is late, stuck, or incorrect. |
+
+A feature is a possible solution. It is not proof that the problem has been solved.
+
+### Output vs outcome
+
+| Output (what the team ships) | Outcome (what changes for the user/business) |
+|---|---|
+| A tracking screen | Customers understand the order's current state. |
+| ETA refresh logic | Customers experience fewer unexpected delivery surprises. |
+| Delay notification | Customers can make an informed decision before the delay becomes a complaint. |
+| Support entry point | Customers resolve delivery issues with less effort. |
+
+Shipping a feature is measurable, but it does not automatically create customer value.
+
+### Product value
+
+Use four lenses when assessing a proposed solution:
+
+- **Desirable / valuable:** Does it solve a meaningful customer problem?
+- **Usable:** Can customers understand the information and take the next step?
+- **Feasible:** Can the team deliver reliable status and ETA information with available data and systems?
+- **Viable:** Does the solution make business sense, including operational cost, support load, trust and retention?
+
+These lenses should be investigated together during product discovery.
+
+## 3. Case-study scope and evidence discipline
+
+This is a public-facing, heuristic teardown of the food-delivery order-tracking experience associated with Swiggy and Zomato.
+
+It does **not** claim access to:
+- Internal product analytics or customer research.
+- The companies' ETA prediction models or dispatch algorithms.
+- Their operational playbooks, experiments, or roadmaps.
+- A controlled, current, version-by-version feature audit.
+
+Before publishing screenshots or making precise feature claims, inspect both apps using your own account and record the app version, date, order stage and observed behaviour. Do not expose personal order details, addresses, phone numbers or delivery-partner information.
+
+### What to inspect in each app
+
+1. What information is visible immediately after checkout?
+2. How are order stages communicated?
+3. Is the ETA shown as a point estimate or a range? Does it visibly update?
+4. Can the customer understand what is happening without interpreting a map?
+5. What happens when the ETA slips?
+6. Can the customer find the right help option for the current order state?
+7. Are status changes timely, clear and actionable?
+8. What information is missing when the order appears stuck?
+
+Record observations separately for Swiggy and Zomato. Avoid assuming that a similar-looking interface works the same way behind the scenes.
+
+## 4. User and job to be done
+
+### Primary user
+
+A customer who has placed a food order and is waiting for delivery.
+
+### Job to be done
+
+> When I have placed a food order, help me understand whether it is progressing as expected, when I should expect it, and what I can do if something changes, so I can plan my time without repeatedly checking or contacting support.
+
+### User needs
+
+- **Functional:** Know the current order state and expected arrival.
+- **Emotional:** Feel informed rather than anxious or ignored.
+- **Practical:** Know what action to take when the order is delayed or blocked.
+
+### Illustrative problem statement
+
+Customers waiting for food delivery may experience uncertainty when order progress, ETA changes or delay explanations are unclear. This can lead to repeated app checking, avoidable support contacts and reduced trust. We should investigate which moments create the most uncertainty and whether clearer, more actionable tracking reduces that uncertainty without increasing notification fatigue or operational cost.
+
+This statement is deliberately a hypothesis. Validate it through interviews, usability tests and product data before treating it as an established fact.
+
+## 5. Experience teardown: Swiggy and Zomato
+
+Treat both products as benchmarks in the same category. The table below is an inspection framework, not a claim that one app is better.
+
+| Dimension | What to examine | Why it matters |
+|---|---|---|
+| Order-state clarity | Are stages understandable and distinct? | Reduces ambiguity. |
+| ETA usefulness | Is the estimate clear and appropriately updated? | Helps customers plan. |
+| Progress visibility | Can users understand progress without relying only on a moving marker? | Makes tracking accessible and interpretable. |
+| Exception handling | Are delays or stalled states explained? | Prevents silence from becoming uncertainty. |
+| Recovery path | Is the correct help action easy to find? | Reduces effort when things go wrong. |
+| Communication | Are updates timely and relevant? | Builds trust without overwhelming users. |
+| Accessibility | Is information available beyond colour or map movement? | Supports more customers and contexts. |
+
+### Teardown worksheet
+
+Complete this after inspecting both apps:
+
+| Observation | Swiggy | Zomato | Evidence |
+|---|---|---|---|
+| First status shown after checkout | To inspect | To inspect | Screenshot / notes |
+| ETA presentation | To inspect | To inspect | Screenshot / notes |
+| Progress stages | To inspect | To inspect | Screenshot / notes |
+| Delay communication | To inspect | To inspect | Screenshot / notes |
+| Help / issue resolution path | To inspect | To inspect | Screenshot / notes |
+| Confusing or missing information | To inspect | To inspect | Screenshot / notes |
+
+Do not fill unknowns with assumptions. "Not observed" is a valid finding.
+
+## 6. Opportunity areas and hypotheses
+
+These are opportunities to investigate, not pre-approved features.
+
+| Opportunity | Hypothesis | How to test |
+|---|---|---|
+| Explain ETA changes | A brief, honest explanation of a meaningful ETA change may improve confidence. | Prototype test; compare comprehension and confidence. |
+| Make order states clearer | Plain-language status descriptions may reduce "what is happening?" confusion. | Moderated usability test. |
+| Proactive exception updates | Timely updates when an order is materially delayed may reduce repeated checking. | Controlled experiment; monitor opt-outs and support contacts. |
+| Contextual recovery | Showing the most relevant help action for the current order state may reduce resolution effort. | Task-based usability test and support funnel analysis. |
+| Accessible progress | A text timeline alongside map-based progress may improve comprehension for more users. | Accessibility review and usability testing. |
+
+## 7. Metrics: measure outcomes, not shipped screens
+
+### Primary outcome metric
+
+**On-time-to-promised-window rate**  
+The percentage of completed orders delivered within the customer-facing promised delivery window.
+
+This is a candidate metric, not a perfect measure of tracking quality. Delivery operations influence it heavily, so it should not be used alone to judge a tracking-interface change.
+
+### Supporting metrics
+
+- **ETA calibration:** How closely predicted arrival times match actual arrival times; evaluate error distribution, not just the average.
+- **Tracking comprehension:** Percentage of tested users who correctly identify the current order state and expected next step.
+- **Unnecessary tracking checks:** Repeated refreshes or returns to the tracking screen, interpreted carefully.
+- **Order-related support contact rate:** Relevant contacts per 1,000 orders.
+- **Issue resolution time:** Time from a delivery issue being raised to resolution.
+- **Customer confidence:** A short post-task or post-delivery survey.
+
+### Guardrail metrics
+
+- Notification opt-out / mute rate.
+- Incorrect or contradictory status reports.
+- Support contacts caused by confusing updates.
+- Refunds or cancellations attributable to delivery issues.
+- Delivery-partner safety and distraction risks.
+- Accessibility failures.
+
+A product change should not be declared successful because clicks, map opens or notification sends increased. Those are activity measures, not necessarily customer outcomes.
+
+## 8. Product discovery plan
+
+Before proposing a solution:
+
+### Customer research
+Interview 5–8 recent food-delivery customers as an initial qualitative sample. This is exploratory, not statistically representative.
+
+Ask:
+1. Tell me about the last time you tracked a food order.
+2. What were you trying to find out?
+3. At what point, if any, did you feel uncertain?
+4. What did you do when the ETA changed?
+5. Did you contact support? Why?
+6. What information would have helped you decide what to do?
+
+Avoid leading questions such as "Would you like a better live map?"
+
+### Behavioural analysis
+If authorised product data were available, segment the journey by:
+- Order stage and elapsed time.
+- ETA changes and actual delivery time.
+- Customer tracking-screen visits.
+- Support contact reason and timing.
+- Cancellation/refund outcomes.
+- New vs repeat customers and relevant delivery contexts.
+
+### Prototype test
+Create a clickable concept for one high-friction moment, such as a materially delayed order. Test whether users can:
+- Explain the current state.
+- Understand the updated expectation.
+- Identify the next useful action.
+- Distinguish confirmed information from estimates.
+
+## 9. Prioritised product recommendation
+
+**Do not jump straight to "build a better live map."**
+
+First identify the highest-uncertainty moment in the delivery journey. If research confirms that customers struggle most when the ETA changes, prototype a clearer delay explanation and contextual next step.
+
+A sensible sequence:
+
+1. Observe the current experience in both apps.
+2. Interview customers about their last real tracking experience.
+3. Identify the most consequential uncertainty moment.
+4. Prototype a small intervention.
+5. Test comprehension and usefulness.
+6. Define an experiment with outcome and guardrail metrics.
+7. Ship only when the team has evidence that the solution is valuable, usable, feasible and viable.
+
+## 10. What I learned
+
+- A visible feature is not the same as a solved problem.
+- Product outputs describe what a team shipped; outcomes describe the change created.
+- Order tracking is not just a map problem. It is also an uncertainty, communication and recovery problem.
+- Metrics need to reflect customer value, with operational and safety guardrails.
+- A teardown should separate observed evidence from hypotheses.
+- Product discovery is about learning what solution is worth building before committing to delivery.
+
+## 11. What I would improve next
+
+- Conduct actual app walkthroughs and add dated, privacy-safe screenshots.
+- Interview customers rather than relying only on my own experience.
+- Create a clickable prototype for one delay scenario.
+- Define an experiment and sample event taxonomy.
+- Revisit the recommendation after collecting evidence.
+
+## 12. Interview question
+
+**Question:** A stakeholder asks you to add live order tracking to a food-delivery app. How would you approach the problem?
+
+**Answer framework:**
+
+1. Clarify the target customer and the problem behind the request.
+2. Understand the existing order journey and points of uncertainty.
+3. Validate the problem through interviews, usability research and data.
+4. Explore alternatives; a live map may not be the best solution.
+5. Assess value, usability, feasibility and business viability.
+6. Define an outcome metric and guardrails.
+7. Prototype, test, iterate and then deliver.
+
+**The key:** I would not accept the requested feature as the problem statement. I would first understand what customer outcome the feature is expected to create.
+
+## 13. References
+
+- [SVPG — Product Discovery](https://www.svpg.com/product-discovery/)
+- [SVPG — The Two Core Competencies](https://www.svpg.com/the-two-core-competencies/)
+- [SVPG — Product Fail](https://www.svpg.com/product-fail/)
+- [SVPG — Focus on Value](https://www.svpg.com/focus-on-value/)
+- [SVPG — Product Model Concepts](https://www.svpg.com/product-model-concepts/)
+
+---
+
+## Repository note
+
+Suggested path: `01-product-thinking/order-tracking-teardown/README.md`
+
+Suggested repository name: `ai-product-management-production-lab`
+
+**Evidence standard:** Label each statement as an observation, hypothesis, proposed metric or recommendation. Never present a hypothesis as a verified fact about Swiggy or Zomato.
