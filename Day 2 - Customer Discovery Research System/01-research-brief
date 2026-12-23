@@ -1,0 +1,73 @@
+Customer Discovery Research System
+
+Build a research workspace with interview recruitment criteria, consent language, interview scripts, observation logs, research notes and synthesis. Test it using clearly
+labelled sample interviews before collecting real ones.
+
+# 01 — Research Brief
+
+## Project
+
+Customer discovery for a hypothetical food-delivery order-tracking experience.
+
+## Background
+
+A product team is exploring whether customers experience uncertainty after placing an order. The team has not yet established the scale, causes or highest-impact moments of that uncertainty.
+
+## Research objective
+
+Understand how customers track food orders, interpret progress and ETA information, respond to changes, and seek help when delivery does not go as expected.
+
+## Primary research question
+
+**How do customers make sense of order progress and decide what to do while waiting for a food delivery?**
+
+## Supporting questions
+
+1. What information do customers look for after checkout?
+2. What makes them trust or distrust an ETA?
+3. What do they do when the ETA changes?
+4. What makes an order feel delayed or stuck?
+5. How do they decide whether to wait, contact support or take another action?
+6. What information do they wish they had at the moment of uncertainty?
+
+## Decisions this research may inform
+
+- Which part of the tracking journey deserves deeper investigation.
+- Whether status clarity, ETA communication or recovery is the more important problem area.
+- What to prototype and test next.
+- Which outcome and guardrail metrics need instrumentation.
+
+## Out of scope
+
+- Proving that one food-delivery company is better than another.
+- Evaluating internal ETA algorithms.
+- Estimating population-wide prevalence from a small interview sample.
+- Asking participants to design the solution for us.
+- Validating a feature idea before understanding the problem.
+
+## Method
+
+- Semi-structured interviews.
+- Ask participants to recall a recent real order.
+- Optional participant-led walkthrough, only if they choose and can do so without exposing private data.
+- Initial qualitative sample: 5–8 participants for exploratory learning; continue until the team has enough evidence for the decision. This is not a statistically representative sample.
+
+## Analysis approach
+
+1. Capture direct quotes and observed behaviours.
+2. Separate facts, interpretations and open questions.
+3. Code notes by behaviour, context, trigger, workaround and consequence.
+4. Cluster repeated patterns.
+5. Look for contradictory and disconfirming evidence.
+6. Rate confidence based on evidence quality, not enthusiasm.
+7. Form opportunity areas, not premature feature specifications.
+
+## Research risks
+
+- Recall bias.
+- Leading questions.
+- Convenience sampling.
+- Social desirability bias.
+- Overgeneralising from a small sample.
+- Treating a loud anecdote as a common pattern.
+- Confusing a proposed feature with a customer need.
