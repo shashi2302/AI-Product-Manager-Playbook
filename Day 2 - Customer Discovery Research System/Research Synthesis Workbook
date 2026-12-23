@@ -1,0 +1,76 @@
+# 07 — Research Synthesis Workbook
+
+## Step 1: Extract evidence units
+
+One row per meaningful behaviour, quote or event.
+
+| Evidence ID | Participant | Evidence type | Evidence / quote | Context | Initial code |
+|---|---|---|---|---|---|
+| E-001 | P-___ | Quote / behaviour | | | |
+| E-002 | P-___ | Quote / behaviour | | | |
+| E-003 | P-___ | Quote / behaviour | | | |
+
+## Step 2: Create affinity clusters
+
+Possible starter codes (do not force evidence into them):
+- ETA expectation.
+- Status comprehension.
+- Delay discovery.
+- Repeated checking.
+- Support seeking.
+- Workaround.
+- Trust and confidence.
+- Positive reassurance.
+- Notification fatigue.
+- Accessibility.
+
+Add, merge or discard codes based on the data.
+
+## Step 3: Theme card
+
+### Theme: [Name]
+
+- **Pattern:** What appears to be happening?
+- **Evidence IDs:** Which notes support it?
+- **Participants represented:** Which participant codes?
+- **Context:** When does it occur?
+- **Counter-evidence:** What does not fit?
+- **Alternative explanations:** What else could explain it?
+- **Confidence:** Low / Medium / High, with rationale.
+- **Next research step:** What would strengthen or challenge this theme?
+
+## Step 4: Insight statement
+
+Use:
+
+"When [context], [user group] struggles to [goal] because [underlying reason], resulting in [consequence]."
+
+Only write this when evidence supports each part. Otherwise label it a hypothesis.
+
+## Step 5: Opportunity question
+
+"How might we help [user] [achieve goal] when [context], without [important downside]?"
+
+Avoid embedding a solution in the question.
+
+## Step 6: Evidence quality review
+
+- Are we relying on one memorable participant?
+- Are direct quotes traceable to notes?
+- Did we include contradictory evidence?
+- Did we distinguish observed behaviour from interpretation?
+- Did we consider sampling bias?
+- Are we overclaiming prevalence?
+- What evidence would change our mind?
+
+## Step 7: Synthesis output
+
+1. Research objective.
+2. Method and sample description.
+3. Themes with evidence.
+4. Contradictory findings.
+5. Unanswered questions.
+6. Opportunity areas.
+7. Recommended next validation step.
+
+Never publish a theme from synthetic practice data as a real customer finding.
