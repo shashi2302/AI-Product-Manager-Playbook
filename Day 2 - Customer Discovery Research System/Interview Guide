@@ -1,0 +1,73 @@
+# 04 — Semi-Structured Interview Guide
+
+**Duration:** 20–30 minutes  
+
+**Goal:** Understand past behaviour, context and consequences—not pitch a feature.
+
+## Opening (2 minutes)
+
+"Thanks for speaking with me. I'm learning about how people experience food-delivery order tracking. I'm interested in what actually happened to you, not what you think the perfect app should do. There are no right or wrong answers. You can skip anything or stop whenever you like."
+
+Confirm consent and recording preference before beginning.
+
+## Warm-up (3 minutes)
+
+1. How often do you usually order food for delivery?
+2. Think about the most recent order you placed. Can you take me through it from checkout onward?
+
+**Probes**
+- What were you doing while waiting?
+- What did you expect to happen next?
+- What did you check, if anything?
+
+## Recent experience deep dive (8–10 minutes)
+
+3. Tell me about the last time you checked the order status.
+4. What were you trying to find out at that moment?
+5. What did the app show you?
+6. What did you understand from that information?
+7. Did anything change between the time you placed the order and delivery?
+8. Tell me about the last time an ETA changed or the order took longer than expected.
+
+**Neutral probes**
+- What happened next?
+- What did you do?
+- How did you decide?
+- What made you say that?
+- Can you remember a specific example?
+
+## Workarounds and consequences (5 minutes)
+
+9. Did you do anything outside the app to get more information?
+10. Did you contact anyone? What prompted that?
+11. Was there anything you found confusing, missing or contradictory?
+12. Did the experience change what you did on a later order?
+
+## Reflection (3 minutes)
+
+13. If you could change one part of that specific experience, what would it be and why?
+14. Is there anything about waiting for a delivery that I haven't asked about?
+
+## Closing (1 minute)
+
+"Thank you. I'll combine experiences across participants and look for patterns. I won't attribute your comments to you by name."
+
+## Avoid these leading questions
+
+| Avoid | Ask instead |
+|---|---|
+| Would a live map help you? | What information did you look for while waiting? |
+| Do you hate inaccurate ETAs? | Tell me about a time the ETA differed from what happened. |
+| Would proactive alerts solve this? | How did you find out when something changed? |
+| Is Swiggy better than Zomato? | What differences have you personally noticed, if any? |
+| Would you use this feature? | What did you do the last time this situation occurred? |
+
+## Interviewer reminders
+
+- Let the participant finish.
+- Do not defend or explain an app.
+- Ask for a recent concrete example.
+- Avoid turning every answer into a feature request.
+- Capture exact wording when useful and permitted.
+- Mark interpretations as interpretations.
+- Note contradictions and uncertainty.
